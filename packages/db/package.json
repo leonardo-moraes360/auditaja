@@ -12,14 +12,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "kysely": "^0.29.8",
+    "kysely": "^0.29.9",
     "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }

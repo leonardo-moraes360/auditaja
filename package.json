@@ -21,10 +21,10 @@
   "devDependencies": {
     "@types/node": "^20",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "next": "16.4.6",
-    "prettier": "^3.9.10",
-    "tsx": "^4.23.15",
+    "eslint-config-next": "16.5.1",
+    "next": "16.5.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "typescript": "^6"
   },
   "packageManager": "pnpm@11.25.0"
